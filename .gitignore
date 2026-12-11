@@ -1,0 +1,48 @@
+# Virtual environments & caches
+.venv/
+venv/
+env/
+.cache/
+environment-lock.txt
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter, OS, and editor artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cluster / runtime logs
+slor-*.out
+slor-*.err
+*.log
+
+# Datasets, model caches, and generated experiment outputs
+/data/
+/results/
+nlp_islands_attention/data/
+nlp_islands_attention/results/
+nlp_islands_attention/*_results/
+nlp_islands_attention/cpu_smoke/
+nlp_islands_attention/custom_results/
+*.pt
+*.pth
+*.npz
+*.npy
+*.safetensors
+
+# Course reports, papers, proposals, and research notes
+/reports_and_notes/
